@@ -2,11 +2,9 @@
 
 <img src="https://luckylillia.com/logo.jpg" width="120" style="border-radius:50%" />
 
-# LLBot
+# 幸运莉莉娅
 
-**LLBot (LuckyLilliaBot / 幸运莉莉娅)**
-
-让部署 QQ 机器人更简单、更高效
+让部署通信机器人更简单、更高效
 
 [![文档](https://img.shields.io/badge/文档-luckylillia.com-ec4899?style=for-the-badge)](https://luckylillia.com)
 [![Telegram](https://img.shields.io/badge/Telegram-群组-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/luckylillia)
@@ -32,9 +30,9 @@
 
 | 仓库 | 说明 |
 |------|------|
-| [LuckyLilliaBot](https://github.com/LLOneBot/LuckyLilliaBot) | LLBot 核心 |
-| [LuckyLillia.Desktop](https://github.com/LLOneBot/LuckyLilliaDesktop.Avalonia) | LLBot 桌面版 |
-| [LuckyLillia.CLI](https://github.com/LLOneBot/LuckyLillia.CLI) | LLBot 命令行版 |
+| [LuckyLilliaBot](https://github.com/LLOneBot/LuckyLilliaBot) | LuckyLillia 核心 |
+| [LuckyLillia.Desktop](https://github.com/LLOneBot/LuckyLilliaDesktop.Avalonia) | LuckyLillia 桌面版 |
+| [LuckyLillia.CLI](https://github.com/LLOneBot/LuckyLillia.CLI) | LuckyLillia 命令行版 |
 
 ## 社群
 
