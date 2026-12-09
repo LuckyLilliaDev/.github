@@ -30,9 +30,9 @@
 
 | 仓库 | 说明 |
 |------|------|
-| [LuckyLilliaBot](https://github.com/LLOneBot/LuckyLilliaBot) | LuckyLillia 核心 |
-| [LuckyLillia.Desktop](https://github.com/LLOneBot/LuckyLilliaDesktop.Avalonia) | LuckyLillia 桌面版 |
-| [LuckyLillia.CLI](https://github.com/LLOneBot/LuckyLillia.CLI) | LuckyLillia 命令行版 |
+| [LuckyLilliaBot](https://github.com/LuckyLilliaDev/LuckyLilliaBot) | LuckyLillia 核心 |
+| [LuckyLillia.Desktop](https://github.com/LuckyLilliaDev/LuckyLillia.Desktop) | LuckyLillia 桌面版 |
+| [LuckyLillia.CLI](https://github.com/LuckyLilliaDev/LuckyLillia.CLI) | LuckyLillia 命令行版 |
 
 ## 社群
 
